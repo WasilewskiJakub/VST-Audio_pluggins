@@ -1,0 +1,26 @@
+.DS_Store
+
+# Build output
+build/
+build-*/
+**/build/
+**/build-*/
+**/build-plugin/
+**/*_artefacts/
+
+# Local generated/staging folders
+delay/autotune_nf_staging/
+
+# Python cache/demo output
+__pycache__/
+*.py[cod]
+delay/build/
+
+# External dependencies fetched locally
+vendor/JUCE/
+delay/vendor/JUCE/
+
+# IDE/editor
+.vscode/
+.idea/
+
